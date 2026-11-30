@@ -2,10 +2,18 @@
 👉Name : Vichuta Pipoppinyo<br>🐇Nickname : Nice<br>🎂Year Birth: 2002<br>🎨Hobby : Play Game, Listen to music, drawing<br>🎓 Education:<br>Bachelor of Science in Information Technology (Graduated: 2024),<br>School of Information Technology, KMUTT<br>🧐 Interested job positions : <br>- Frontend  Developer<br>- UX/UI designer<br>- Game Developer<br>- Graphic Designer
 
 ## 💼 Current Work: Full Stack Developer @ Speak Education
-> Source code ของบริษัทเป็น private จึงสรุปผลงานและแนบตัวอย่างวิดีโอไว้ที่นี่แทน
+> 🔒 Source code ของบริษัทเป็น **private** จึงเปิดให้ดูไม่ได้ จึงสรุปผลงานและแนบตัวอย่างวิดีโอไว้ที่นี่แทน
+> ยินดีเล่ารายละเอียดของแต่ละโปรเจคในการสัมภาษณ์ค่ะ
 
-### 🎮 CodeVenture : เว็บแอปเกมสอนเขียนโปรแกรมสำหรับเด็ก
-เกมสอนเขียนโค้ดทั้งแบบ **Icon / Block / Text (Python)** มีระบบสำหรับโรงเรียน และโหมดแข่งขันระดับประเทศ (Codi Arena)
+### 🎮 CodeVenture : แพลตฟอร์มเรียนโค้ดและ AI ผ่านเกมสำหรับเด็ก 5–15 ปี
+[![CodeVenture](https://img.shields.io/badge/🌐_เว็บไซต์-codeventure.app-1867C0?style=for-the-badge)](https://codeventure.app/)
+[![YouTube](https://img.shields.io/badge/▶️_วิดีโอตัวอย่างเกม-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=HSDcf-s_JaY)
+
+[![ดูตัวอย่างเกม CodeVenture](https://img.youtube.com/vi/HSDcf-s_JaY/maxresdefault.jpg)](https://www.youtube.com/watch?v=HSDcf-s_JaY)
+
+เด็กเรียนเขียนโค้ดผ่านเกมตั้งแต่ **Icon Coding → Block Coding → Text Coding (Python/JavaScript)** มีระบบสำหรับโรงเรียน และโหมดแข่งขันระดับประเทศ (Codi Arena)
+**20,000+ ผู้ใช้ · 2,000+ ด่าน · 32 คอร์ส** (ตามข้อมูลบนเว็บไซต์)
+
 ดูแล **8 โปรเจค** ในบทบาท Frontend · Game Developer · Game Designer · Tester · Event & Sales Support
 
 **สิ่งที่รับผิดชอบ**
