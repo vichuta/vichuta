@@ -61,13 +61,13 @@
 </details>
 ### 🎬 ตัวอย่างผลงาน
 <br>
-▶️ [วิดีโอตัวอย่างเกม (YouTube)](https://www.youtube.com/watch?v=HSDcf-s_JaY)
+▶️ [วิดีโอตัวอย่างเกม](https://www.youtube.com/watch?v=HSDcf-s_JaY)
 
 <a href="https://www.youtube.com/watch?v=HSDcf-s_JaY">
   <img src="https://img.youtube.com/vi/HSDcf-s_JaY/maxresdefault.jpg" alt="ดูตัวอย่างเกม CodeVenture" width="480">
 </a>
 
-📎 [Portfolio บน Canva](https://canva.link/xf0hkab7nsalxti) 
+📎 [My Portfolio](https://canva.link/xf0hkab7nsalxti) 
 
 ### 🌐 Public Projects : เล่นได้จริงบนเว็บ
 มินิเกมการเรียนรู้ใน [Think Digital](https://think-digital.app/) ที่เปิดให้ประชาชนทั่วไปเล่นฟรี
