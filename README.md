@@ -2,8 +2,8 @@
 👉Name : Vichuta Pipoppinyo<br>🐇Nickname : Nice<br>🎂Year Birth: 2002<br>🎨Hobby : Play Game, Listen to music, drawing<br>🎓 Education:<br>Bachelor of Science in Information Technology (Graduated: 2024),<br>School of Information Technology, KMUTT<br>🧐 Interested job positions : <br>- Frontend  Developer<br>- UX/UI designer<br>- Game Developer<br>- Graphic Designer
 
 ## 💼 Current Work: Full Stack Developer @ Speak Education
-> 🔒 Source code ของบริษัทเป็น **private** จึงเปิดให้ดูไม่ได้ จึงสรุปผลงานและแนบตัวอย่างวิดีโอไว้ที่นี่แทน
-> ยินดีเล่ารายละเอียดของแต่ละโปรเจคในการสัมภาษณ์ค่ะ
+> - 🔒 Source code ของบริษัทเป็น **private** จึงไม่สามารถแนุญาตให้เปิดดูตัว code ได้ ซึ่งมีเตรียม portfolio และวิดีโอผลงานแทน
+> - ยินดีเล่ารายละเอียดของแต่ละโปรเจคในการสัมภาษณ์ค่ะ
 
 ### 🎮 CodeVenture : แพลตฟอร์มเรียนโค้ดและ AI ผ่านเกมสำหรับเด็ก 5–15 ปี
 🌐 [CodeVenture](https://codeventure.app/)<br> 
