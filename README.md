@@ -1,6 +1,28 @@
 # 💫 About Me:
 👉Name : Vichuta Pipoppinyo<br>🐇Nickname : Nice<br>🎂Year Birth: 2002<br>🎨Hobby : Play Game, Listen to music, drawing<br>🎓 Education:<br>Bachelor of Science in Information Technology (Graduated: 2024),<br>School of Information Technology, KMUTT<br>🧐 Interested job positions : <br>- Frontend  Developer<br>- UX/UI designer<br>- Game Developer<br>- Graphic Designer
 
+## 💼 Current Work: Full Stack Developer @ Speak Education
+> Source code ของโปรเจคที่บริษัทเป็น private จึงสรุปผลงานและแนบตัวอย่างวิดีโอไว้ที่นี่แทน
+
+### 🎮 CodeVenture : แพลตฟอร์มเรียนเขียนโค้ดผ่านเกม
+ผลิตภัณฑ์ของบริษัท ฉันทำทั้งฝั่ง Frontend, Game Development และ Game Design
+
+**สิ่งที่ฉันรับผิดชอบ**
+- 🧩 พัฒนา **Game Creator Mode (Sandbox)** เกือบทั้งระบบ รวมถึงออกแบบกติกาการสร้างเกม และทำงานร่วมกับ Backend ในส่วน Save API
+- 🕹️ รับ concept/gameplay คร่าวๆ จากหัวหน้า แล้วพัฒนาเป็นเกมที่เล่นได้จริงครบวงจร ทั้งเงื่อนไขแพ้/ชนะ ข้อความ error, edge cases, animation และเสียง
+- 🎨 เขียนหน้า UI ตาม Figma/spec ให้ตรงดีไซน์
+- 🧪 ทดสอบทุก case บนหลายอุปกรณ์ และบันทึก bug อย่างเป็นระบบ
+
+**Tech ที่ใช้**: Vue.js · Vuetify · Vite · JavaScript/TypeScript · [เติมเครื่องมือเกม/ไลบรารีที่ใช้จริง]
+
+**ผลลัพธ์**
+- [เช่น ส่งมอบเกมจำนวน X เกม / มี PR ที่ merge แล้ว XX รายการใน 1 เดือน]
+- [เช่น ลดบั๊ก/เวลา ... ด้วย ...]
+
+### 🎬 ตัวอย่างผลงาน
+[![Demo](ลิงก์ภาพตัวอย่าง.gif)](ลิงก์วิดีโอหรือ Canva)
+
+📎 [Portfolio บน Canva](ลิงก์) · 📄 [Resume](ลิงก์)
 
 ## 🌐 Socials:
 [![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/niceza_vct) [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/vichuta.pipoppinyo.9) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/nn.nice_vct) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:nice17032545@gmail.com) 
