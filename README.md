@@ -6,12 +6,7 @@
 > ยินดีเล่ารายละเอียดของแต่ละโปรเจคในการสัมภาษณ์ค่ะ
 
 ### 🎮 CodeVenture : แพลตฟอร์มเรียนโค้ดและ AI ผ่านเกมสำหรับเด็ก 5–15 ปี
-[![CodeVenture](https://img.shields.io/badge/🌐_เว็บไซต์-codeventure.app-1867C0?style=for-the-badge)](https://codeventure.app/)
-[![YouTube](https://img.shields.io/badge/▶️_วิดีโอตัวอย่างเกม-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=HSDcf-s_JaY)
-
-<a href="https://www.youtube.com/watch?v=HSDcf-s_JaY">
-  <img src="https://img.youtube.com/vi/HSDcf-s_JaY/maxresdefault.jpg" alt="ดูตัวอย่างเกม CodeVenture" width="480">
-</a>
+🌐 [CodeVenture](https://codeventure.app/)<br>
 
 เด็กเรียนเขียนโค้ดผ่านเกมตั้งแต่ **Icon Coding → Block Coding → Text Coding (Python/JavaScript)** มีระบบสำหรับโรงเรียน และโหมดแข่งขันระดับประเทศ (Codi Arena)
 **20,000+ ผู้ใช้ · 2,000+ ด่าน · 32 คอร์ส** (ตามข้อมูลบนเว็บไซต์)
@@ -45,7 +40,7 @@
 
 | โปรเจค | คืออะไร |
 |---|---|
-| **codeventure-mvp-frontend** ⭐ | เว็บหลักของผู้เรียน รวมเนื้อหาบทเรียนและเกมสอนเขียนโค้ดทั้งแบบ Icon / Block / Text (Python) รวมถึง Game Creator Mode ที่ให้ผู้เรียนสร้างเกมของตัวเอง |
+| **codeventure-mvp-frontend** ⭐ | เว็บหลักของผู้เรียน รวมเนื้อหาบทเรียนและเกมสอนเขียนโค้ดทั้งแบบ Icon / Block / Text (Python) รวมถึง Game Creator Mode ที่ให้ผู้เรียนสร้างเกมของตัวเอง 🌐 [CodeVenture](https://codeventure.app/)|
 | **codeventure-mvp-api** | REST API หลักของระบบ จัดการผู้ใช้ ข้อมูลบทเรียน และการบันทึกข้อมูลโปรเจคของผู้เรียน |
 | **codeventure-bof** | ระบบหลังบ้าน (Back Office) สำหรับทีมงานจัดการข้อมูลและเนื้อหาในระบบ |
 | **codeventure-game** | คลังเนื้อหาของเกม ได้แก่ ด่าน แผนที่ และเครื่องมือช่วยจัดการข้อมูลเกม |
@@ -63,11 +58,16 @@
 |---|---|
 | **debug-master** | เกมฝึกหาและแก้บั๊กโค้ด มีโหมดแข่งแบบ Live Race สำหรับเล่นหน้างานอีเวนต์/บูธ |
 | **codeventure-ai-challenge** | เกม *Codi's Prompt Adventures* ฝึกเขียน prompt สั่งงาน AI เชื่อมกับระบบ Codi Arena |
-
+</details>
 ### 🎬 ตัวอย่างผลงาน
-[![Demo](ลิงก์ภาพ.gif)](ลิงก์วิดีโอหรือ Canva)
+<br>
+▶️ [วิดีโอตัวอย่างเกม (YouTube)](https://www.youtube.com/watch?v=HSDcf-s_JaY)
 
-📎 [Portfolio บน Canva](ลิงก์) · 📄 [Resume](ลิงก์)
+<a href="https://www.youtube.com/watch?v=HSDcf-s_JaY">
+  <img src="https://img.youtube.com/vi/HSDcf-s_JaY/maxresdefault.jpg" alt="ดูตัวอย่างเกม CodeVenture" width="480">
+</a>
+
+📎 [Portfolio บน Canva]([ลิงก์](https://canva.link/xf0hkab7nsalxti)) 
 
 ### 🌐 Public Projects : เล่นได้จริงบนเว็บ
 มินิเกมการเรียนรู้ใน [Think Digital](https://think-digital.app/) ที่เปิดให้ประชาชนทั่วไปเล่นฟรี
